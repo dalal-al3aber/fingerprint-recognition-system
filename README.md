@@ -51,4 +51,5 @@ The system was tested with different lighting conditions and face angles.
 Results images are saved in the results/ folder.
 
 ## Author
-Student Project - Computer Vision
+Academic Researcher: Dalal Balid Al-Abir
+Al-Mergib University - Faculty of Engineering - Department of Computer
